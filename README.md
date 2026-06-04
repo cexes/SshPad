@@ -2,6 +2,18 @@
 
 Terminal SSH client inspired by the DataPad connection flow.
 
+```text
+        .-.
+       |_:_|
+      /(_Y_)\
+     ( \/M\/ )
+      '.`-'.'
+        /|\
+       /_|_\
+
+   May the source be with you.
+```
+
 SshPad saves server profiles, connects to SSH servers directly or through an
 SSH jump/intermediary server, opens interactive SSH shells, and starts local
 TCP tunnels using the same `direct-tcpip` forwarding pattern used by DataPad.
